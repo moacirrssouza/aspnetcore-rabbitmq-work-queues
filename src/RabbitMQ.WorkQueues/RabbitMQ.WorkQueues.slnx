@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NewTask/NewTask.csproj" Id="1310e873-f922-40ec-8971-f21d7aeac5a0" />
+  <Project Path="Worker/Worker.csproj" Id="fe559b79-05ed-4f10-a5a4-c5f80adc806d" />
+</Solution>

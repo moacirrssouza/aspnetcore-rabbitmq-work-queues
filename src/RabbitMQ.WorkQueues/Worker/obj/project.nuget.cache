@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "pvmRiikSCis=",
+  "success": true,
+  "projectFilePath": "C:\\Projetos\\aspnetcore-rabbitmq-work-queues\\RabbitMQ.WorkQueues\\Worker\\Worker.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MoacirSouza\\.nuget\\packages\\rabbitmq.client\\7.2.0\\rabbitmq.client.7.2.0.nupkg.sha512",
+    "C:\\Users\\MoacirSouza\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
